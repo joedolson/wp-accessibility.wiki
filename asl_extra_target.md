@@ -1,0 +1,38 @@
+
+Customize the default value for extra skiplink. Turns on extra skiplink options in WP Accessibility versions > 1.9.0.
+
+## Auto-generated Example
+
+```php
+add_filter(
+   'asl_extra_target',
+    function( string Value ) {
+        // Your code here.
+        return Value;
+    }
+);
+```
+
+## Parameters
+
+- *`string`* `Value` to use as a default for the extra skiplink target.
+
+## Returns
+
+`string` 
+
+## Files
+
+- [src/wp-accessibility.php:361](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L361)
+```php
+apply_filters( 'asl_extra_target', '' )
+```
+
+- [src/wp-accessibility-settings.php:204](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L204)
+```php
+apply_filters( 'asl_extra_target', '' )
+```
+
+
+
+[← All Hooks](Hooks)
