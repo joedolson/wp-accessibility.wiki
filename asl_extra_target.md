@@ -6,16 +6,16 @@ Customize the default value for extra skiplink. Turns on extra skiplink options 
 ```php
 add_filter(
    'asl_extra_target',
-    function( string Value ) {
+    function( string $setting ) {
         // Your code here.
-        return Value;
+        return $setting;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `Value` to use as a default for the extra skiplink target.
+- *`string`* `$setting` Value to use as a default for the extra skiplink target.
 
 ## Returns
 

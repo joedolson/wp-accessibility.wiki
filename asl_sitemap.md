@@ -6,16 +6,16 @@ Customize the default value for sitemap skiplink. Turns on sitemap skiplink opti
 ```php
 add_filter(
    'asl_sitemap',
-    function( string Value ) {
+    function( string $setting ) {
         // Your code here.
-        return Value;
+        return $setting;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `Value` to use as a default for the sitemap.
+- *`string`* `$setting` Value to use as a default for the sitemap.
 
 ## Returns
 
