@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'asl_sitemap', '' )
 ```
 
-- [src/wp-accessibility-settings.php:190](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L190)
+- [src/wp-accessibility-settings.php:194](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L194)
 ```php
 apply_filters( 'asl_sitemap', '' )
 ```

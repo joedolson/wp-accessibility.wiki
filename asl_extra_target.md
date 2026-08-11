@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'asl_extra_target', '' )
 ```
 
-- [src/wp-accessibility-settings.php:207](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L207)
+- [src/wp-accessibility-settings.php:211](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L211)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```
