@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:501](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L501)
+- [src/wp-accessibility.php:546](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L546)
 ```php
 apply_filters( 'wpa_remove_titles', $remove_titles )
 ```

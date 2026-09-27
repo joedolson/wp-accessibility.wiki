@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:512](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L512)
+- [src/wp-accessibility.php:557](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L557)
 ```php
 apply_filters( 'wpa_viewport', $set_viewport )
 ```

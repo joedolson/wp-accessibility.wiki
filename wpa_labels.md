@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:404](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L404)
+- [src/wp-accessibility.php:449](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L449)
 ```php
 apply_filters( 'wpa_labels', $labels )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:445](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L445)
+- [src/wp-accessibility.php:490](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L490)
 ```php
 apply_filters( 'wpa_show_alt_selector', '.hentry img[alt]:not([alt=""]), .comment-content img[alt]:not([alt=""]), #content img[alt]:not([alt=""]),.entry-content img[alt]:not([alt=""])' )
 ```
