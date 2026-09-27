@@ -6,10 +6,7 @@ Filter the URL to the stylesheet controlling large font views.
 ```php
 add_filter(
    'wpa_fontsize_css',
-    function(
-        string $stylesheet,
-        __FILE__ = null
-    ) {
+    function( string $stylesheet ) {
         // Your code here.
         return $stylesheet;
     }
@@ -19,7 +16,6 @@ add_filter(
 ## Parameters
 
 - *`string`* `$stylesheet` URL for increased font size stylesheet. Default empty string.
-- `__FILE__`
 
 ## Returns
 
@@ -29,7 +25,7 @@ add_filter(
 
 - [src/wp-accessibility-toolbar.php:93](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L93)
 ```php
-apply_filters( 'wpa_fontsize_css', '', __FILE__ )
+apply_filters( 'wpa_fontsize_css', '' )
 ```
 
 - [src/wp-accessibility-toolbar.php:212](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L212)
