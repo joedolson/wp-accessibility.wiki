@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:354](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L354)
+- [src/wp-accessibility.php:358](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L358)
 ```php
 apply_filters( 'wpa_skiplink_styles', $styles )
 ```
