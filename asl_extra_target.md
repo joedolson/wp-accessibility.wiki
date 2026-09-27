@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:410](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L410)
+- [src/wp-accessibility.php:413](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L413)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```

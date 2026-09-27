@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:528](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L528)
+- [src/wp-accessibility.php:531](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L531)
 ```php
 apply_filters( 'wpa_track_view_statistics', $track )
 ```

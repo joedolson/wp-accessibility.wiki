@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:516](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L516)
+- [src/wp-accessibility.php:519](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L519)
 ```php
 apply_filters( 'wpa_view_remediation_logs', current_user_can( 'manage_options' ) )
 ```

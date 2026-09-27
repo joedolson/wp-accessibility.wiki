@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:427](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L427)
+- [src/wp-accessibility.php:430](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L430)
 ```php
 apply_filters( 'asl_sitemap', '' )
 ```
