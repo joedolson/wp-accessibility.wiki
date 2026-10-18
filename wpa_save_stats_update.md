@@ -24,7 +24,7 @@ add_action(
 
 ## Files
 
-- [src/wp-accessibility-stats.php:121](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L121)
+- [src/wp-accessibility-stats.php:125](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L125)
 ```php
 do_action( 'wpa_save_stats_update', $exists, $stats )
 ```

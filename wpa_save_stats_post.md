@@ -26,7 +26,7 @@ add_action(
 
 ## Files
 
-- [src/wp-accessibility-stats.php:154](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L154)
+- [src/wp-accessibility-stats.php:158](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L158)
 ```php
 do_action( 'wpa_save_stats_post', $stat, $stats, $post_ID )
 ```

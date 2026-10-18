@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:509](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L509)
+- [src/wp-accessibility.php:519](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L519)
 ```php
 apply_filters( 'wpa_underline_target', 'a' )
 ```

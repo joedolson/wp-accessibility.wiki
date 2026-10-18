@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:413](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L413)
+- [src/wp-accessibility.php:423](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L423)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```
 
-- [src/wp-accessibility-settings.php:211](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L211)
+- [src/wp-accessibility-settings.php:219](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L219)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```

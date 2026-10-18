@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-toolbar.php:93](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L93)
+- [src/wp-accessibility-toolbar.php:97](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L97)
 ```php
 apply_filters( 'wpa_fontsize_css', '' )
 ```
 
-- [src/wp-accessibility-toolbar.php:212](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L212)
+- [src/wp-accessibility-toolbar.php:216](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L216)
 ```php
 apply_filters( 'wpa_fontsize_css', '' )
 ```

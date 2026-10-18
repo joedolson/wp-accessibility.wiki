@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-toolbar.php:81](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L81)
+- [src/wp-accessibility-toolbar.php:85](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L85)
 ```php
 apply_filters( 'wpa_toolbar_css', plugins_url( 'toolbar/css/a11y.css', __FILE__ ) )
 ```
