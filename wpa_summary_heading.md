@@ -29,7 +29,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:1028](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L1028)
+- [src/wp-accessibility.php:1027](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L1027)
 ```php
 apply_filters( 'wpa_summary_heading', __( 'Summary', 'wp-accessibility' ), $post_id )
 ```

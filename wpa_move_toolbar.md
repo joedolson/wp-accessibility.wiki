@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-toolbar.php:195](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L195)
+- [src/wp-accessibility-toolbar.php:194](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L194)
 ```php
 apply_filters( 'wpa_move_toolbar', $default )
 ```

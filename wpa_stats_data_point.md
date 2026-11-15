@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-stats.php:463](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L463)
+- [src/wp-accessibility-stats.php:466](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L466)
 ```php
 apply_filters( 'wpa_stats_data_point', $return, $post, $type )
 ```

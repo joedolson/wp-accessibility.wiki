@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-alt.php:134](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-alt.php#L134)
+- [src/wp-accessibility-alt.php:132](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-alt.php#L132)
 ```php
 apply_filters( 'wpa_case_insensitive', $case_insensitive )
 ```

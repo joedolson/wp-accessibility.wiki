@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-stats.php:212](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L212)
+- [src/wp-accessibility-stats.php:215](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-stats.php#L215)
 ```php
 apply_filters( 'wpa_get_current_url', $current_url )
 ```

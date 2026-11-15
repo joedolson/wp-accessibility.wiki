@@ -28,7 +28,7 @@ add_filter(
 apply_filters( 'wpa_fontsize_css', '' )
 ```
 
-- [src/wp-accessibility-toolbar.php:216](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L216)
+- [src/wp-accessibility-toolbar.php:215](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-toolbar.php#L215)
 ```php
 apply_filters( 'wpa_fontsize_css', '' )
 ```

@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility-alt.php:94](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-alt.php#L94)
+- [src/wp-accessibility-alt.php:92](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-alt.php#L92)
 ```php
 apply_filters( 'wpa_long_alt', 140 )
 ```
