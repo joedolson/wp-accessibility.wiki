@@ -15,7 +15,7 @@ add_filter(
 
 ## Parameters
 
-- *`string`* `$setting` Value to use as a default for the extra skiplink target.
+- *`string`* `$setting` Value to use as a default for the extra skiplink.
 
 ## Returns
 
@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:423](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L423)
+- [src/wp-accessibility-settings.php:229](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L229)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```
 
-- [src/wp-accessibility-settings.php:229](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L229)
+- [src/wp-accessibility.php:423](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L423)
 ```php
 apply_filters( 'asl_extra_target', '' )
 ```

@@ -9,6 +9,11 @@
 - [`wpa_case_sensitive`](wpa_case_sensitive) Filter array of case sensitive strings that make alt text suspicious.
 - [`wpa_long_alt`](wpa_long_alt) What length of an alt text is considered long. Default `140`.
 
+## wp-accessibility-settings.php
+
+- [`asl_extra_target`](asl_extra_target) Customize the default value for extra skiplink. Turns on extra skiplink options in WP Accessibility versions > 1.9.0.
+- [`asl_sitemap`](asl_sitemap) Customize the default value for sitemap skiplink. Turns on sitemap skiplink options in WP Accessibility versions > 1.9.0.
+
 ## wp-accessibility-stats.php
 
 - [`wpa_get_current_url`](wpa_get_current_url) Filter the URL returned for the current URL.
@@ -24,8 +29,6 @@
 
 ## wp-accessibility.php
 
-- [`asl_extra_target`](asl_extra_target) Customize the default value for extra skiplink. Turns on extra skiplink options in WP Accessibility versions > 1.9.0.
-- [`asl_sitemap`](asl_sitemap) Customize the default value for sitemap skiplink. Turns on sitemap skiplink options in WP Accessibility versions > 1.9.0.
 - [`wpa_disable_labels`](wpa_disable_labels) Filter whether automatic labeling is enabled.
 - [`wpa_labels`](wpa_labels) Customize labels passed to automatically label core WordPress fields.
 - [`wpa_remove_titles`](wpa_remove_titles) Filter whether title attributes are removed. Used to be image titles only, now applies buttons and links, as well.

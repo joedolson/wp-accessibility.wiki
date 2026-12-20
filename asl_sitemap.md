@@ -6,16 +6,16 @@ Customize the default value for sitemap skiplink. Turns on sitemap skiplink opti
 ```php
 add_filter(
    'asl_sitemap',
-    function( string $setting ) {
+    function( string $settingValue ) {
         // Your code here.
-        return $setting;
+        return $settingValue;
     }
 );
 ```
 
 ## Parameters
 
-- *`string`* `$setting` Value to use as a default for the sitemap.
+- *`string`* `$settingValue` to use as a default for the sitemap.
 
 ## Returns
 
@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [src/wp-accessibility.php:440](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L440)
+- [src/wp-accessibility-settings.php:212](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L212)
 ```php
 apply_filters( 'asl_sitemap', '' )
 ```
 
-- [src/wp-accessibility-settings.php:212](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility-settings.php#L212)
+- [src/wp-accessibility.php:440](https://github.com/joedolson/wp-accessibility/blob/master/src/wp-accessibility.php#L440)
 ```php
 apply_filters( 'asl_sitemap', '' )
 ```
